@@ -19,6 +19,13 @@ const LaInfoList = () => import("./views/la/la_info_list.vue");
 const Report = () => import("./views/report/report.vue");
 const RegisteredDealer = () => import("./views/report/registered_dealer.vue");
 const PresentStockSummary = () => import("./views/report/present_stock_summary.vue");
+const LaDueCollection = () => import("./views/report/la_due_collection.vue");
+const AmMoDealerPerformance = () => import("./views/report/am_mo_dealer_performance.vue");
+const DealerInventoryStockRisk = () => import("./views/report/dealer_inventory_stock_risk.vue");
+const ProductPortfolioPerformance = () => import("./views/report/product_portfolio_performance.vue");
+const AppUsageDataUpdate = () => import("./views/report/app_usage_data_update.vue");
+const DealerPaymentDueAging = () => import("./views/report/dealer_payment_due_aging.vue");
+const BusinessRiskOpportunity = () => import("./views/report/business_risk_opportunity.vue");
 
 const routes = [
   {
@@ -71,6 +78,41 @@ const routes = [
     path: "/present_stock_summary",
     name: "present_stock_summary",
     component: PresentStockSummary,
+  },
+  {
+    path: "/la-due-collection",
+    name: "la-due-collection",
+    component: LaDueCollection,
+  },
+  {
+    path: "/am-mo-dealer-performance",
+    name: "am-mo-dealer-performance",
+    component: AmMoDealerPerformance,
+  },
+  {
+    path: "/dealer-inventory-stock-risk",
+    name: "dealer-inventory-stock-risk",
+    component: DealerInventoryStockRisk,
+  },
+  {
+    path: "/product-portfolio-performance",
+    name: "product-portfolio-performance",
+    component: ProductPortfolioPerformance,
+  },
+  {
+    path: "/app-usage-data-update",
+    name: "app-usage-data-update",
+    component: AppUsageDataUpdate,
+  },
+  {
+    path: "/dealer-payment-due-aging",
+    name: "dealer-payment-due-aging",
+    component: DealerPaymentDueAging,
+  },
+  {
+    path: "/business-risk-opportunity",
+    name: "business-risk-opportunity",
+    component: BusinessRiskOpportunity,
   },
   {
     path: "/registered-dealer-report",
